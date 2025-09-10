@@ -26,8 +26,8 @@ override LDFLAGS  += -Wl,-rpath=${CUDAPATH}/lib
 override LDFLAGS  += -lcublas
 override LDFLAGS  += -lcudart
 
-COMPUTE      ?= 50
-CUDA_VERSION ?= 11.8.0
+COMPUTE      ?= 75
+CUDA_VERSION ?= 13.0.1
 IMAGE_DISTRO ?= ubi8
 
 override NVCCFLAGS ?=
