@@ -111,9 +111,9 @@ template <class T> class GPU_Test {
         : d_devNumber(dev), d_doubles(doubles), d_tensors(tensors), d_kernelFile(kernelFile){
         checkError(cuDeviceGet(&d_dev, d_devNumber));
 
-	CUexecAffinityParam affinity_param = { CU_EXEC_AFFINITY_TYPE_MAX };
-	CUctxCreateParams create_params = { .execAffinityParams = &affinity_param };
-	checkError(cuCtxCreate(&d_ctx, &create_params, 0, d_dev));
+        CUexecAffinityParam affinity_param = { CU_EXEC_AFFINITY_TYPE_MAX };
+        CUctxCreateParams create_params = { .execAffinityParams = &affinity_param };
+        checkError(cuCtxCreate(&d_ctx, &create_params, 0, d_dev));
 
         bind();
 
